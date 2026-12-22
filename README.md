@@ -1,5 +1,7 @@
 # Tic-Tac-Toe
 
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white) ![.NET Framework 4.7.2](https://img.shields.io/badge/.NET_Framework-4.7.2-512BD4?style=flat&logo=dotnet&logoColor=white) ![Windows Forms](https://img.shields.io/badge/Windows_Forms-0078D4?style=flat)
+
 A two-player X and O game for Windows, written in C# with Windows Forms.
 
 ![Tic-Tac-Toe](screenshots/winner.png)
